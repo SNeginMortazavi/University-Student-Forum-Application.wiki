@@ -1,8 +1,9 @@
 My name is Negin Mortazavi. I am the master student in computer science at Nort\
 heastern University, sillicon valley campus. I am very interested in Machine le\
 arning, data science and data analytics areas. You can find the list of my proj\
-ects outlined on my LinkedIn profile: https://www.linkedin.com/in/s-negin-morta\
-zavi-9032a464/
+ects outlined on my LinkedIn profile: 
+
+https://www.linkedin.com/in/s-negin-mortazavi-9032a464/
 
 The purpose of this repository is that for this course we will not be submittin\
 g any source code to Blackboard, instead all of our source code should be avail\
