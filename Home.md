@@ -3,7 +3,7 @@ Welcome to **"Northeastern University Student Forum"** Project for Web Developme
 <img width="727" alt="image17" src="https://user-images.githubusercontent.com/32236552/39020996-c14a3fee-43e3-11e8-9d2a-07cf6f827898.png">
 
 
-The information of the students contributed in this project:
+The information of the students contributed in this project is as follow:
 
 
 
