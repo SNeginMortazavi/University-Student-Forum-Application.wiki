@@ -1,7 +1,7 @@
 **Wiki**
 
-* [Frontend](https://github.com/SNeginMortazavi/project-N-Q-C/wiki/Frontend)
-* [Backend](https://github.com/SNeginMortazavi/project-N-Q-C/wiki/Backend)
+* [Frontend](https://github.com/SNeginMortazavi/University-Student-Forum-Application/wiki/Frontend)
+* [Backend](https://github.com/SNeginMortazavi/University-Student-Forum-Application/wiki/Backend)
   * [MongoDB cloud database on mlab](https://github.com/SNeginMortazavi/project-N-Q-C/wiki/MongoDB)
   * [S3, Cloud Storage on AWS](https://github.com/SNeginMortazavi/project-N-Q-C/wiki/S3)
   * [Authentication and Authorization](https://github.com/SNeginMortazavi/project-N-Q-C/wiki/Authentication&Authorization)
